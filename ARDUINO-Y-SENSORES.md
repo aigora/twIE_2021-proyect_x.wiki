@@ -17,3 +17,7 @@ Frecuencia de muestreo de 1 muestras por segundo (1 Hz)
 
 
 Con el uso de estos dos sensores, una placa de Arduino y un programa en c, vamos a ser capaces de tomar datos o valores de estos sensores, ya sea ambos a la vez o individualmente, para que nos muestre los máximos, mínimos y un promedio de estas mediciones, así como comprobar si los sensores están operando correctamente.
+
+Ejemplo de operación:
+![](https://github.com/aigora/twIE_2021-proyect_x/blob/master/ejemplo%20medicion.png)
+
